@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+/* Modals Style */
+.ant-modal-content {
+    background-color: oklch(21% 0.006 285.885) !important;
+
+    .ant-modal-header {
+        background-color: oklch(21% 0.006 285.885) !important;
+
+        .ant-modal-title {
+            color: oklch(87.1% 0.006 286.286);
+        }
+
+    }
+
+    label {
+        color: oklch(87.1% 0.006 286.286) !important;
+    }
+
+    .ant-select-selector,
+    input,
+    textarea,
+    select {
+        background-color: oklch(27.4% 0.006 286.033) !important;
+        border: none !important;
+    }
+}
+
+.ant-select-dropdown{
+    background-color: oklch(27.4% 0.006 286.033) !important;
+    .ant-select-item-option-content{
+        color: oklch(87.1% 0.006 286.286);
+    }
+        
+}
